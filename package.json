@@ -1,0 +1,42 @@
+{
+  "name": "twilio_setup",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "agent": "node pageo/scripts/get-agent.js",
+    "sync:woo-catalog": "node pageo/scripts/sync-woo-catalog.js --force"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.89.0",
+    "@azure/msal-node": "^5.3.0",
+    "alawmulaw": "^6.0.0",
+    "axios": "^1.18.1",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.2.1",
+    "form-data": "^4.0.0",
+    "formdata-node": "^6.0.3",
+    "fuse.js": "^7.3.0",
+    "libphonenumber-js": "^1.13.7",
+    "minimist": "^1.2.8",
+    "moment-timezone": "^0.6.2",
+    "mysql2": "^3.23.1",
+    "node-fetch": "^2.7.0",
+    "nodemailer": "^6.9.4",
+    "pdfkit": "^0.17.2",
+    "pptxgenjs": "^4.0.1",
+    "twilio": "^5.13.1",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

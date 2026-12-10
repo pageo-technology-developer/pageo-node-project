@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PAGEO quotation</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #1f2933; }
+    header { background: #005baa; color: #fff; padding: 16px 24px; }
+    main { max-width: 980px; margin: 24px auto; padding: 0 16px 40px; }
+    .card { background: #fff; border: 1px solid #d9e2ec; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+    label { display: block; font-size: 12px; color: #52606d; margin-bottom: 4px; }
+    input, textarea { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #bcccdc; border-radius: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border-bottom: 1px solid #e4e7eb; padding: 6px; vertical-align: top; text-align: left; }
+    button { background: #005baa; color: #fff; border: 0; border-radius: 4px; padding: 8px 14px; cursor: pointer; }
+    button.secondary { background: #52606d; }
+    button.light { background: #fff; color: #005baa; border: 1px solid #005baa; }
+    .row-actions { display: flex; gap: 8px; margin-top: 12px; }
+    .message { padding: 10px 12px; border-radius: 4px; margin-bottom: 12px; }
+    .error { background: #ffe3e3; color: #9b1c1c; }
+    .ok { background: #e3f9e5; color: #014807; }
+    .muted { color: #52606d; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>PAGEO quotation</strong>
+    <div id="subtitle" class="muted"></div>
+  </header>
+  <main>
+    <div id="banner"></div>
+    <div class="card" id="requirement-card"></div>
+    <form id="editor" class="card" hidden>
+      <div class="grid">
+        <div><label>Reference</label><input id="reference_code" disabled></div>
+        <div><label>Status</label><input id="status" disabled></div>
+        <div><label>Company</label><input id="customer_company"></div>
+        <div><label>Contact</label><input id="contact_name"></div>
+        <div><label>Email</label><input id="customer_email"></div>
+        <div><label>Currency</label><input id="currency" maxlength="3" placeholder="EUR"></div>
+        <div><label>Billing details</label><textarea id="billing_details" rows="3"></textarea></div>
+        <div><label>Delivery details</label><textarea id="delivery_details" rows="3"></textarea></div>
+        <div><label>Payment terms</label><input id="payment_terms"></div>
+        <div><label>Vat</label><input id="vat"></div>
+        <div><label>Delivery terms</label><input id="delivery_terms"></div>
+        <div><label>Incoterms</label><input id="incoterms"></div>
+        <div><label>Offer validity</label><input id="offer_validity"></div>
+        <div><label>Warranty</label><input id="warranty"></div>
+        <div><label>Delivery Details</label><input id="delivery_details"></div>
+        <div><label>Shipping amount</label><input id="shipping_amount" value="0"></div>
+      </div>
+      <div style="margin-top:12px">
+        <label>Notes</label>
+        <textarea id="notes" rows="3"></textarea>
+      </div>
+      <h3>Lines</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th><th>SKU</th><th>Qty</th><th>Price</th><th>Discount %</th><th>VAT %</th><th></th>
+          </tr>
+        </thead>
+        <tbody id="lines"></tbody>
+      </table>
+      <div class="row-actions">
+        <button type="button" class="light" id="add-line">Add line</button>
+        <input id="product-search" placeholder="Search catalog" style="max-width:240px">
+        <button type="button" class="secondary" id="search-products">Search</button>
+      </div>
+      <div id="search-results" class="muted"></div>
+      <p id="totals"></p>
+      <button type="submit">Save quotation</button>
+    </form>
+  </main>
+  <script>
+    const threadId = location.pathname.split("/").filter(Boolean).slice(-2, -1)[0];
+    const banner = document.getElementById("banner");
+    const fields = ["customer_company","contact_name","customer_email","billing_details","vat","delivery_details","currency","payment_terms","delivery_terms","incoterms","offer_validity","warranty","delivery_details","shipping_amount","notes"];
+
+    function show(type, text) {
+      banner.innerHTML = `<div class="message ${type}">${text}</div>`;
+    }
+
+    function lineRow(line = {}) {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td><input class="product_name" value="${line.product_name || ""}"><input type="hidden" class="product_slug" value="${line.product_slug || ""}"></td>
+        <td><input class="sku" value="${line.sku || ""}"></td>
+        <td><input class="quantity" value="${line.quantity || ""}"></td>
+        <td><input class="unit_price" value="${line.unit_price || ""}"></td>
+        <td><input class="discount_percent" value="${line.discount_percent || "0"}"></td>
+        <td><input class="tax_rate" value="${line.tax_rate || "0"}"></td>
+        <td><button type="button" class="secondary remove">Remove</button></td>`;
+      tr.querySelector(".remove").onclick = () => tr.remove();
+      return tr;
+    }
+
+    function readLines() {
+      return [...document.querySelectorAll("#lines tr")].map((tr) => ({
+        product_slug: tr.querySelector(".product_slug").value,
+        product_name: tr.querySelector(".product_name").value,
+        sku: tr.querySelector(".sku").value,
+        quantity: tr.querySelector(".quantity").value,
+        unit_price: tr.querySelector(".unit_price").value,
+        discount_percent: tr.querySelector(".discount_percent").value,
+        tax_rate: tr.querySelector(".tax_rate").value
+      }));
+    }
+
+    function fill(state, suggested) {
+      const requirement = state.quotation_requirement;
+      const quote = state.quotation;
+      document.getElementById("subtitle").textContent = `Draft thread ${state.thread_id}`;
+      const card = document.getElementById("requirement-card");
+      if (requirement === "NOT_REQUIRED") {
+        card.innerHTML = `<p>Quotation not required for this draft.</p>`;
+      } else if (requirement === "REVIEW") {
+        card.innerHTML = `<p>Quotation requirement needs review.</p>
+          <button type="button" id="mark-required">Quotation required</button>
+          <button type="button" class="secondary" id="mark-not">Not required</button>`;
+      } else if (!quote) {
+        card.innerHTML = `<p><strong>Quotation required.</strong> No quotation has been created yet.</p>
+          <button type="button" id="create">Create quotation</button>`;
+      } else {
+        card.innerHTML = `<p>Quotation <strong>${quote.reference_code}</strong> · ${quote.status}</p>`;
+        if (quote.status === "SENT") {
+          card.innerHTML += `<p>Sent ${quote.sent_at || ""}. This quotation is locked.</p>`;
+        }
+      }
+      document.getElementById("mark-required")?.addEventListener("click", () => setRequirement("REQUIRED"));
+      document.getElementById("mark-not")?.addEventListener("click", () => setRequirement("NOT_REQUIRED"));
+      document.getElementById("create")?.addEventListener("click", createQuotation);
+
+      const editor = document.getElementById("editor");
+      if (!quote || quote.status === "SENT") {
+        editor.hidden = !quote;
+        if (quote?.status === "SENT") {
+          editor.hidden = false;
+          [...editor.querySelectorAll("input, textarea, button")].forEach((el) => { el.disabled = true; });
+        }
+      } else {
+        editor.hidden = false;
+      }
+      if (!quote) return;
+      document.getElementById("reference_code").value = quote.reference_code || "";
+      document.getElementById("status").value = quote.status || "";
+      fields.forEach((name) => {
+        const el = document.getElementById(name);
+        if (el) el.value = quote[name] || (name === "shipping_amount" ? "0" : "");
+      });
+      const body = document.getElementById("lines");
+      body.innerHTML = "";
+      (quote.lines || []).forEach((line) => body.appendChild(lineRow(line)));
+      (suggested || []).forEach((line) => {
+        if (!(quote.lines || []).some((existing) => existing.product_name === line.product_name)) {
+          body.appendChild(lineRow(line));
+        }
+      });
+      document.getElementById("totals").textContent =
+        `Subtotal ${quote.subtotal} · Discount ${quote.discount_total} · VAT ${quote.tax_total} · Total ${quote.grand_total} ${quote.currency || ""}`;
+    }
+
+    async function load() {
+      const res = await fetch(`/api/email/thread/${threadId}/quotation`);
+      const data = await res.json();
+      if (!res.ok) return show("error", data.error || "Could not load quotation");
+      fill(data);
+    }
+
+    async function setRequirement(quotation_requirement) {
+      const res = await fetch(`/api/email/thread/${threadId}/quotation-requirement`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ quotation_requirement })
+      });
+      const data = await res.json();
+      if (!res.ok) return show("error", data.error || "Could not update requirement");
+      fill(data);
+    }
+
+    async function createQuotation() {
+      const res = await fetch(`/api/email/thread/${threadId}/quotation`, { method: "POST" });
+      const data = await res.json();
+      if (!res.ok) return show("error", data.error || "Could not create quotation");
+      show("ok", data.created ? "Quotation created. Enter quantity and price, then save." : "Opened the existing quotation.");
+      fill(data, data.suggested_products);
+    }
+
+    document.getElementById("add-line").onclick = () => {
+      document.getElementById("lines").appendChild(lineRow());
+    };
+
+    document.getElementById("search-products").onclick = async () => {
+      const q = document.getElementById("product-search").value;
+      const res = await fetch(`/api/email/catalog/products?q=${encodeURIComponent(q)}`);
+      const data = await res.json();
+      const box = document.getElementById("search-results");
+      box.innerHTML = "";
+      (data.products || []).forEach((product) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "light";
+        button.textContent = `${product.product_name} ${product.sku || ""} ${product.unit_price || "no catalog price"}`;
+        button.onclick = () => document.getElementById("lines").appendChild(lineRow({
+          product_name: product.product_name,
+          product_slug: product.slug,
+          sku: product.sku,
+          unit_price: product.unit_price || "",
+          quantity: ""
+        }));
+        box.appendChild(button);
+      });
+    };
+
+    document.getElementById("editor").onsubmit = async (event) => {
+      event.preventDefault();
+      const payload = { lines: readLines() };
+      fields.forEach((name) => { payload[name] = document.getElementById(name).value; });
+      const res = await fetch(`/api/email/thread/${threadId}/quotation`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+      if (!res.ok) return show("error", data.error || "Save failed");
+      show("ok", "Quotation saved.");
+      fill(data);
+    };
+
+    load().catch((err) => show("error", err.message));
+  </script>
+</body>
+</html>

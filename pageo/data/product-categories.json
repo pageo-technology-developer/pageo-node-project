@@ -1,0 +1,425 @@
+[
+  {
+    "id": 37,
+    "name": "Accelerometers",
+    "slug": "accelerometers",
+    "parent": 36,
+    "description": "",
+    "display": "default",
+    "image": {
+      "id": 101,
+      "date_created": "2025-02-10T06:56:08",
+      "date_created_gmt": "2025-02-10T06:56:08",
+      "date_modified": "2025-02-10T06:56:08",
+      "date_modified_gmt": "2025-02-10T06:56:08",
+      "src": "https://pageotech.com/wp-content/uploads/2025/02/ACCELEROMETERS-500x500-1-150x150-1.png",
+      "name": "ACCELEROMETERS-500&#215;500-1-150&#215;150",
+      "alt": ""
+    },
+    "menu_order": 43,
+    "count": 0,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/37",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ],
+      "up": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/36"
+        }
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "name": "Accessories",
+    "slug": "accessories-acoustics",
+    "parent": 42,
+    "description": "",
+    "display": "default",
+    "image": {
+      "id": 4049,
+      "date_created": "2025-02-27T09:51:02",
+      "date_created_gmt": "2025-02-27T09:51:02",
+      "date_modified": "2025-02-27T09:51:02",
+      "date_modified_gmt": "2025-02-27T09:51:02",
+      "src": "https://pageotech.com/wp-content/uploads/2025/02/GRAS_RA0113_700x700-min.png",
+      "name": "GRAS_RA0113_700x700-min",
+      "alt": ""
+    },
+    "menu_order": 16,
+    "count": 3,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/55",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ],
+      "up": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/42"
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "name": "Accessories",
+    "slug": "accessories-presence-image",
+    "parent": 56,
+    "description": "",
+    "display": "default",
+    "image": null,
+    "menu_order": 33,
+    "count": 0,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/60",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ],
+      "up": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/56"
+        }
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "name": "Accessories",
+    "slug": "accessories-pressure",
+    "parent": 61,
+    "description": "",
+    "display": "default",
+    "image": {
+      "id": 6008,
+      "date_created": "2025-10-22T12:15:32",
+      "date_created_gmt": "2025-10-22T12:15:32",
+      "date_modified": "2025-10-22T12:15:32",
+      "date_modified_gmt": "2025-10-22T12:15:32",
+      "src": "https://pageotech.com/wp-content/uploads/2025/10/TK4_700x700-min.png",
+      "name": "TK4_700x700-min",
+      "alt": ""
+    },
+    "menu_order": 39,
+    "count": 0,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/66",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ],
+      "up": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/61"
+        }
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "name": "Accessories",
+    "slug": "accessories",
+    "parent": 36,
+    "description": "",
+    "display": "default",
+    "image": null,
+    "menu_order": 45,
+    "count": 0,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/41",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ],
+      "up": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/36"
+        }
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "name": "Accessories",
+    "slug": "accessories-temperature",
+    "parent": 67,
+    "description": "",
+    "display": "default",
+    "image": {
+      "id": 6008,
+      "date_created": "2025-10-22T12:15:32",
+      "date_created_gmt": "2025-10-22T12:15:32",
+      "date_modified": "2025-10-22T12:15:32",
+      "date_modified_gmt": "2025-10-22T12:15:32",
+      "src": "https://pageotech.com/wp-content/uploads/2025/10/TK4_700x700-min.png",
+      "name": "TK4_700x700-min",
+      "alt": ""
+    },
+    "menu_order": 57,
+    "count": 1,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/72",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ],
+      "up": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/67"
+        }
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "name": "Accessories",
+    "slug": "accessories-strenght-torque",
+    "parent": 73,
+    "description": "",
+    "display": "default",
+    "image": null,
+    "menu_order": 50,
+    "count": 0,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/76",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ],
+      "up": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/73"
+        }
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "name": "Accessories",
+    "slug": "accessories-acquisition-systems",
+    "parent": 77,
+    "description": "",
+    "display": "default",
+    "image": {
+      "id": 127,
+      "date_created": "2025-02-10T07:19:21",
+      "date_created_gmt": "2025-02-10T07:19:21",
+      "date_modified": "2025-02-10T07:19:21",
+      "date_modified_gmt": "2025-02-10T07:19:21",
+      "src": "https://pageotech.com/wp-content/uploads/2025/02/DAQ-150x150-1.jpg",
+      "name": "DAQ-150&#215;150",
+      "alt": ""
+    },
+    "menu_order": 19,
+    "count": 0,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/79",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ],
+      "up": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/77"
+        }
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "name": "ACOUSTICS",
+    "slug": "acoustics",
+    "parent": 0,
+    "description": "",
+    "display": "default",
+    "image": {
+      "id": 3004,
+      "date_created": "2025-02-20T14:29:59",
+      "date_created_gmt": "2025-02-20T14:29:59",
+      "date_modified": "2025-02-20T14:29:59",
+      "date_modified_gmt": "2025-02-20T14:29:59",
+      "src": "https://pageotech.com/wp-content/uploads/2025/02/GRAS_46AE_700x700-min.png",
+      "name": "GRAS_46AE_700x700-min",
+      "alt": ""
+    },
+    "menu_order": 3,
+    "count": 21,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/42",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "name": "ACQUISITION SYSTEMS",
+    "slug": "acquisition-systems",
+    "parent": 0,
+    "description": "",
+    "display": "default",
+    "image": {
+      "id": 4316,
+      "date_created": "2025-03-04T16:23:20",
+      "date_created_gmt": "2025-03-04T16:23:20",
+      "date_modified": "2025-03-04T16:23:20",
+      "date_modified_gmt": "2025-03-04T16:23:20",
+      "src": "https://pageotech.com/wp-content/uploads/2025/03/DEWESOFT_SIRIUS_700x700-min.png",
+      "name": "DEWESOFT_SIRIUS_700x700-min",
+      "alt": ""
+    },
+    "menu_order": 17,
+    "count": 0,
+    "_links": {
+      "self": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories/77",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://pageotech.com/wp-json/wc/v3/products/categories"
+        }
+      ]
+    }
+  }
+]

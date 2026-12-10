@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="{{document.language}}" dir="{{document.dir}}">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{document.fontsHref}}">
+<link rel="stylesheet" href="pageo.css">
+
+<style>
+body {
+    color: #111;
+    font-size: 12px;
+}
+.page {
+    min-height: 650px;
+}
+.quotation-title {
+    color: #111;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0;
+    margin: 0 0 22px;
+    text-transform: uppercase;
+}
+.quotation-top {
+    display: grid;
+    grid-template-columns: 1fr 245px;
+    gap: 56px;
+    margin-bottom: 22px;
+}
+.block-title {
+    font-weight: 700;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+.customer-block,
+.details-block {
+    min-height: 118px;
+    line-height: 1.45;
+}
+.details-block > div {
+    display: grid;
+    grid-template-columns: 82px 1fr;
+    gap: 10px;
+    margin-bottom: 3px;
+}
+.details-block span {
+    font-weight: 700;
+}
+.details-block strong {
+    font-weight: 400;
+    text-align: left;
+}
+.attention-lines {
+    border-top: 1px solid #111;
+    border-bottom: 1px solid #111;
+    line-height: 1.55;
+    margin: 8px 0 20px;
+    padding: 7px 0;
+}
+.quote-date {
+    margin: 0 0 12px;
+}
+.quote-meta {
+    margin: 10px 0 24px;
+    color: #666;
+    font-size: 13px;
+}
+.quote-intro {
+    margin: 20px 0 28px;
+    line-height: 1.5;
+}
+.quote-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    table-layout: fixed;
+}
+.quote-table th {
+    background: #fff;
+    color: #111;
+    text-align: left;
+    padding: 5px 4px;
+    border: 0;
+    border-bottom: 1px solid #111;
+    font-size: 11px;
+}
+.quote-table td {
+    border: 0;
+    padding: 7px 4px;
+    vertical-align: top;
+    background: #fff !important;
+    font-size: 11px;
+    line-height: 1.35;
+}
+.quote-table th:nth-child(1),
+.quote-table td:nth-child(1) {
+    width: 42px;
+}
+.quote-table th:nth-child(2),
+.quote-table td:nth-child(2) {
+    width: 42px;
+}
+.quote-table th:nth-child(4),
+.quote-table td:nth-child(4) {
+    width: 82px;
+}
+.quote-table th:nth-child(5),
+.quote-table td:nth-child(5) {
+    width: 92px;
+}
+.quote-table th:nth-child(6),
+.quote-table td:nth-child(6) {
+    width: 88px;
+}
+.quote-note,
+.quote-disclaimer {
+    margin-top: 24px;
+    line-height: 1.5;
+}
+.quote-disclaimer {
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #ddd;
+    padding-top: 16px;
+}
+.price-cell {
+    white-space: nowrap;
+    font-weight: 600;
+    color: #111;
+}
+.money-cell,
+.total-cell {
+    text-align: right;
+    white-space: nowrap;
+}
+.pos-cell,
+.qty-cell {
+    text-align: left;
+    white-space: nowrap;
+}
+.line-description {
+    margin-top: 4px;
+}
+.totals {
+    margin: 18px 0 18px auto;
+    width: 300px;
+}
+.totals div {
+    display: grid;
+    grid-template-columns: 1fr 110px;
+    gap: 12px;
+    margin-bottom: 7px;
+}
+.totals strong {
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+.grand-total {
+    border-top: 1px solid #111;
+    padding-top: 8px;
+}
+.commercial-terms {
+    margin-top: 20px;
+    width: 360px;
+}
+.commercial-terms div {
+    display: grid;
+    grid-template-columns: 135px 1fr;
+    gap: 12px;
+    margin-bottom: 7px;
+}
+.commercial-terms span {
+    font-weight: 700;
+}
+.commercial-terms strong {
+    font-weight: 400;
+}
+.bank-page {
+    page-break-before: always;
+    padding-top: 20px;
+}
+.bank-page h1 {
+    color: #111;
+}
+.bank-details {
+    margin-top: 46px;
+    line-height: 1.75;
+}
+</style>
+
+</head>
+
+<body style="font-family: {{document.fontFamily}}; direction: {{document.dir}};">
+
+<div class="page">
+
+<h1 class="quotation-title">{{quotation.title}}</h1>
+
+<section class="quotation-top">
+<div class="customer-block">
+<div class="block-title">CUSTOMER:</div>
+{{customer.details}}
+</div>
+<div class="details-block">
+<div class="block-title">DETAILS:</div>
+{{quotation.right_references}}
+</div>
+</section>
+
+<div class="attention-lines">
+<div>{{customer.fao_line}}</div>
+<div>{{customer.email_line}}</div>
+</div>
+
+<p class="quote-date">{{quotation.city_date}}</p>
+
+{{sections.introduction}}
+
+{{sections.products}}
+
+<section class="commercial-terms">
+{{sections.commercial}}
+</section>
+
+{{sections.notes}}
+
+{{sections.pricing_note}}
+
+{{sections.disclaimer}}
+
+</div>
+
+<div class="page bank-page">
+<h1 class="quotation-title">{{quotation.title}}</h1>
+<section class="bank-details">
+{{quotation.bank_details}}
+</section>
+</div>
+
+</body>
+</html>

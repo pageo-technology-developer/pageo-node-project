@@ -1,0 +1,178 @@
+body {
+    font-family: "Noto Sans", sans-serif;
+    margin: 0;
+    color: #333;
+}
+.page {
+    width: 100%;
+    box-sizing: border-box;
+}
+@page {
+    margin: 95px 40px 70px 40px;
+}
+
+header {
+    position: fixed;
+    top: -80px;
+    left: 0;
+    right: 0;
+
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 2px solid #005baa;
+    background: #fff;
+
+    padding: 10px 40px;
+    box-sizing: border-box;
+}
+
+.logo {
+    max-height: 60px;
+}
+
+.company h2 {
+    margin: 0;
+    color: #005baa;
+    font-size: 28px;
+}
+
+.company p {
+    margin: 4px 0 0;
+    color: #666;
+}
+
+.hero {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.hero .left {
+    flex: 1;
+    margin-top:30px;
+}
+
+.hero .right img {
+    max-width: 280px;
+    max-height: 280px;
+}
+
+h1 {
+    color: #005baa;
+    margin-top: 0;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #005baa;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table td {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    vertical-align: top;
+}
+
+table tr:nth-child(even) td {
+    background: #f9f9f9;
+}
+
+.personalized {
+    background: #f5f8fc;
+    padding: 20px;
+    border-left: 4px solid #005baa;
+    margin: 30px 0;
+}
+section,
+table,
+.hero,
+.personalized {
+    page-break-inside: avoid;
+}
+
+img {
+    page-break-inside: avoid;
+}
+
+table {
+    page-break-inside: auto;
+}
+
+tr {
+    page-break-inside: avoid;
+}
+
+.page-break {
+    page-break-after: always;
+}
+
+html[dir="rtl"] body,
+body[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .hero {
+    flex-direction: row-reverse;
+}
+
+html[dir="rtl"] ul {
+    padding-left: 0;
+    padding-right: 20px;
+}
+
+html[dir="rtl"] .personalized {
+    border-left: none;
+    border-right: 4px solid #005baa;
+}
+
+html[dir="rtl"] table td,
+html[dir="rtl"] table th {
+    text-align: right;
+}
+
+table th {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    background: #005baa;
+    color: #fff;
+    text-align: left;
+    font-weight: 700;
+}
+
+footer {
+    position: fixed;
+    bottom: -55px;
+    left: 0;
+    right: 0;
+
+    height: 35px;
+
+    border-top: 1px solid #ddd;
+
+    padding: 8px 40px;
+
+    text-align: center;
+
+    font-size: 9px;
+
+    color: #666;
+
+    background: #fff;
+
+    box-sizing: border-box;
+}

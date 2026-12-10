@@ -1,0 +1,3482 @@
+{
+  "mario-garcik-2": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "mario-garcik-2"
+    ]
+  },
+  "mario-garcik": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "mario-garcik"
+    ]
+  },
+  "variohm-vlp-vxp": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "variohm-vlp-vxp"
+    ]
+  },
+  "vxp-mechanical-stroke": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "vxp-mechanical-stroke"
+    ]
+  },
+  "vlp-mechanical-stroke": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "vlp-mechanical-stroke"
+    ]
+  },
+  "vlp-vxp-family": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "vlp-vxp-family"
+    ]
+  },
+  "variohm-elpm": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "variohm-elpm"
+    ]
+  },
+  "elpm-mounting-option": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "elpm-mounting-option"
+    ]
+  },
+  "elpm-mechanical-stroke": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "elpm-mechanical-stroke"
+    ]
+  },
+  "elpm-sealing": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "elpm-sealing"
+    ]
+  },
+  "kavlico-pte5000-packard": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "kavlico-pte5000-packard"
+    ]
+  },
+  "kavlico-pte5000-m12-4pin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "kavlico-pte5000-m12-4pin"
+    ]
+  },
+  "kavlico-pte5000-din-175301": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "kavlico-pte5000-din-175301"
+    ]
+  },
+  "kavlico-pte5000-gsd": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "kavlico-pte5000-gsd"
+    ]
+  },
+  "baumer-ur12-d50-uamc-7bcu": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-ur12-d50-uamc-7bcu"
+    ]
+  },
+  "baumer-ur12-d50-iamc-7bcu": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-ur12-d50-iamc-7bcu"
+    ]
+  },
+  "baumer-ur12-d50-uamc-7bf": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-ur12-d50-uamc-7bf"
+    ]
+  },
+  "baumer-ur12-d50-iamc-7bf": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-ur12-d50-iamc-7bf"
+    ]
+  },
+  "baumer-u300-d50-dpmj-72cu": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-u300-d50-dpmj-72cu"
+    ]
+  },
+  "baumer-uf300-d50-dpmj-72n": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf300-d50-dpmj-72n"
+    ]
+  },
+  "baumer-uf200-da0-uamj-72n": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-da0-uamj-72n"
+    ]
+  },
+  "baumer-uf200-da0-uamj-72cv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-da0-uamj-72cv"
+    ]
+  },
+  "baumer-uf200-da0-iamo-72n": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-da0-iamo-72n"
+    ]
+  },
+  "baumer-uf200-da0-iamo-72cv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-da0-iamo-72cv"
+    ]
+  },
+  "baumer-uf200-d50-uamj-72n": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-d50-uamj-72n"
+    ]
+  },
+  "baumer-uf200-d50-uamj-72cv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-d50-uamj-72cv"
+    ]
+  },
+  "baumer-uf200-d50-iamo-72n": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-d50-iamo-72n"
+    ]
+  },
+  "baumer-uf200-d50-iamo-72cv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-d50-iamo-72cv"
+    ]
+  },
+  "baumer-uf200-d25-uamj-72n": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-d25-uamj-72n"
+    ]
+  },
+  "baumer-uf200-d25-uamj-72cv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-d25-uamj-72cv"
+    ]
+  },
+  "baumer-uf200-d25-iamo-72n": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-d25-iamo-72n"
+    ]
+  },
+  "baumer-uf200-d25-iamo-72cv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-uf200-d25-iamo-72cv"
+    ]
+  },
+  "baumer-om60-pr1000-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr1000-hh-yufv"
+    ]
+  },
+  "baumer-om60-pr1000-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr1000-hh-yifv"
+    ]
+  },
+  "baumer-om60-pr1000-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr1000-hh-txfv"
+    ]
+  },
+  "baumer-om60-pr0450-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0450-hh-yufv"
+    ]
+  },
+  "baumer-om60-pr0450-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0450-hh-yifv"
+    ]
+  },
+  "baumer-om60-pr0450-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0450-hh-txfv"
+    ]
+  },
+  "baumer-om60-pr0135-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0135-hh-yufv"
+    ]
+  },
+  "baumer-om60-pr0135-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0135-hh-yifv"
+    ]
+  },
+  "baumer-om60-pr0135-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0135-hh-txfv"
+    ]
+  },
+  "baumer-om60-pr0060-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0060-hh-yufv"
+    ]
+  },
+  "baumer-om60-pr0060-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0060-hh-yifv"
+    ]
+  },
+  "baumer-om60-pr0060-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0060-hh-txfv"
+    ]
+  },
+  "baumer-om60-pr0030-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0030-hh-yufv"
+    ]
+  },
+  "baumer-om60-pr0030-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0030-hh-yifv"
+    ]
+  },
+  "baumer-om60-pr0030-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-pr0030-hh-txfv"
+    ]
+  },
+  "baumer-om60-lr1000-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr1000-hh-yufv"
+    ]
+  },
+  "baumer-om60-lr1000-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr1000-hh-yifv"
+    ]
+  },
+  "baumer-om60-lr1000-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr1000-hh-txfv"
+    ]
+  },
+  "baumer-om60-lr0450-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0450-hh-yufv"
+    ]
+  },
+  "baumer-om60-lr0450-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0450-hh-yifv"
+    ]
+  },
+  "baumer-om60-lr0450-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0450-hh-txfv"
+    ]
+  },
+  "baumer-om60-lr0135-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0135-hh-yufv"
+    ]
+  },
+  "baumer-om60-lr0135-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0135-hh-yifv"
+    ]
+  },
+  "baumer-om60-lr0135-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0135-hh-txfv"
+    ]
+  },
+  "baumer-om60-lr0060-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0060-hh-yufv"
+    ]
+  },
+  "baumer-om60-lr0060-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0060-hh-yifv"
+    ]
+  },
+  "baumer-om60-lr0060-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0060-hh-txfv"
+    ]
+  },
+  "baumer-om60-lr0030-hh-yufv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0030-hh-yufv"
+    ]
+  },
+  "baumer-om60-lr0030-hh-yifv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0030-hh-yifv"
+    ]
+  },
+  "baumer-om60-lr0030-hh-txfv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om60-lr0030-hh-txfv"
+    ]
+  },
+  "baumer-om30-p0550-hv-yun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0550-hv-yun"
+    ]
+  },
+  "baumer-om30-p0550-hv-yin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0550-hv-yin"
+    ]
+  },
+  "baumer-om30-p0550-hv-txn": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0550-hv-txn"
+    ]
+  },
+  "baumer-om30-p0350-hv-yun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0350-hv-yun"
+    ]
+  },
+  "baumer-om30-p0350-hv-yin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0350-hv-yin"
+    ]
+  },
+  "baumer-om30-p0350-hv-txn": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0350-hv-txn"
+    ]
+  },
+  "baumer-om30-p0100-hv-yun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0100-hv-yun"
+    ]
+  },
+  "baumer-om30-p0100-hv-yin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0100-hv-yin"
+    ]
+  },
+  "baumer-om30-p0100-hv-txn": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-p0100-hv-txn"
+    ]
+  },
+  "baumer-om30-l0550-hv-yun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0550-hv-yun"
+    ]
+  },
+  "baumer-om30-l0550-hv-yin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0550-hv-yin"
+    ]
+  },
+  "baumer-om30-l0550-hv-txn": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0550-hv-txn"
+    ]
+  },
+  "baumer-om30-l0350-hv-yun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0350-hv-yun"
+    ]
+  },
+  "baumer-om30-l0350-hv-yin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0350-hv-yin"
+    ]
+  },
+  "baumer-om30-l0350-hv-txn": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0350-hv-txn"
+    ]
+  },
+  "baumer-om30-l0100-hv-yun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0100-hv-yun"
+    ]
+  },
+  "baumer-om30-l0100-hv-yin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0100-hv-yin"
+    ]
+  },
+  "baumer-om30-l0100-hv-txn": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om30-l0100-hv-txn"
+    ]
+  },
+  "baumer-om20-p0120-hh-aun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0120-hh-aun"
+    ]
+  },
+  "baumer-om20-p0120-hh-ain": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0120-hh-ain"
+    ]
+  },
+  "baumer-om20-p0120-hh-yun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0120-hh-yun"
+    ]
+  },
+  "baumer-om20-p0120-hh-yin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0120-hh-yin"
+    ]
+  },
+  "baumer-om20-p0120-hh-txn": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0120-hh-txn"
+    ]
+  },
+  "baumer-om20-p0026-hh-aun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0026-hh-aun"
+    ]
+  },
+  "baumer-om20-p0026-hh-ain": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0026-hh-ain"
+    ]
+  },
+  "baumer-om20-p0026-hh-yun": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0026-hh-yun"
+    ]
+  },
+  "baumer-om20-p0026-hh-yin": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0026-hh-yin"
+    ]
+  },
+  "baumer-om20-p0026-hh-txn": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "baumer-om20-p0026-hh-txn"
+    ]
+  },
+  "ppt_pressure-3-8unf": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "ppt_pressure-3-8unf"
+    ]
+  },
+  "ppt_pressure_m10x1": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "ppt_pressure_m10x1"
+    ]
+  },
+  "aviorace-sp": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-sp"
+    ]
+  },
+  "ppt-threads": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "ppt-threads"
+    ]
+  },
+  "aviorace-ps3-8ht": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-ps3-8ht"
+    ]
+  },
+  "aviorace-ps3-8": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-ps3-8"
+    ]
+  },
+  "aviorace-spxxht-m8": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "aviorace-spxxht-m8"
+    ]
+  },
+  "aviorace-spxxm8": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-spxxm8"
+    ]
+  },
+  "aviorace-ir200": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-ir200"
+    ]
+  },
+  "aviorace-ir1000": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-ir1000"
+    ]
+  },
+  "aviorace-dia19": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-dia19"
+    ]
+  },
+  "aviorace-dia13pj": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-dia13pj"
+    ]
+  },
+  "aviorace-dia13": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-dia13"
+    ]
+  },
+  "aviorace-dia95pj": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-dia95pj"
+    ]
+  },
+  "aviorace-dia95": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-dia95"
+    ]
+  },
+  "aviorace-srr": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-srr"
+    ]
+  },
+  "srr-shaft-style": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srr-shaft-style"
+    ]
+  },
+  "srr-housing": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srr-housing"
+    ]
+  },
+  "srr-angle-value": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srr-angle-value"
+    ]
+  },
+  "aviorace-srh": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-srh"
+    ]
+  },
+  "srh-shaft-style": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh-shaft-style"
+    ]
+  },
+  "srh-output-directions": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh-output-directions"
+    ]
+  },
+  "srh-power-supply": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh-power-supply"
+    ]
+  },
+  "srh-housing": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh-housing"
+    ]
+  },
+  "srh-angle-value": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh-angle-value"
+    ]
+  },
+  "aviorace-tk4": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-tk4"
+    ]
+  },
+  "aviorace-tck": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-tck"
+    ]
+  },
+  "aviorace-svh": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-svh"
+    ]
+  },
+  "aviorace-ar006": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-ar006"
+    ]
+  },
+  "aviorace-imu-attitude": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-imu-attitude"
+    ]
+  },
+  "aviorace-imu": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "aviorace-imu"
+    ]
+  },
+  "imu-attitude-aviorace-gyr-cut-off": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-attitude-aviorace-gyr-cut-off"
+    ]
+  },
+  "imu-aviorace-gyr-cut-off": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-aviorace-gyr-cut-off"
+    ]
+  },
+  "imu-attitude-aviorace-acc-cut-off": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-attitude-aviorace-acc-cut-off"
+    ]
+  },
+  "imu-aviorace-acc-cut-off": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-aviorace-acc-cut-off"
+    ]
+  },
+  "imu-aviorace-gyr-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-aviorace-gyr-range"
+    ]
+  },
+  "imu-attitude-aviorace-gyr-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-attitude-aviorace-gyr-range"
+    ]
+  },
+  "imu-aviorace-acc-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-aviorace-acc-range"
+    ]
+  },
+  "imu-attitude-aviorace-acc-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-attitude-aviorace-acc-range"
+    ]
+  },
+  "imu-attitude-aviorace-baud-rate": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-attitude-aviorace-baud-rate"
+    ]
+  },
+  "imu-aviorace-baud-rate": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "imu-aviorace-baud-rate"
+    ]
+  },
+  "custom-linear-potentiomer-aviorace-ar24-014-01a": {
+    "market_areas_contatti": [
+      "Manufacturing",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Engineering",
+      "Mechanical Design"
+    ],
+    "prodotti_contatti": [
+      "custom-linear-potentiomer-aviorace-ar24-014-01a"
+    ]
+  },
+  "test-too-complicated": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "test-too-complicated"
+    ]
+  },
+  "custom-pressure-sensor-keller-21c-81642-11": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "custom-pressure-sensor-keller-21c-81642-11"
+    ]
+  },
+  "gras-ra0519-legacy-pn-gr0339": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-ra0519-legacy-pn-gr0339"
+    ]
+  },
+  "izze-irimu-v2": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "izze-irimu-v2"
+    ]
+  },
+  "izze-irrhs-v2": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "izze-irrhs-v2"
+    ]
+  },
+  "izze-sgamp-v2": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "izze-sgamp-v2"
+    ]
+  },
+  "izze-irts-uk-v3": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "izze-irts-uk-v3"
+    ]
+  },
+  "irts-uk-v3-update-rate": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-uk-v3-update-rate"
+    ]
+  },
+  "irts-uk-v3-field-of-view": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-uk-v3-field-of-view"
+    ]
+  },
+  "irts-uk-v3-channels": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-uk-v3-channels"
+    ]
+  },
+  "izze-irts-ak-v3": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "izze-irts-ak-v3"
+    ]
+  },
+  "irts-ak-v3-update-rate": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-ak-v3-update-rate"
+    ]
+  },
+  "irts-ak-v3-field-of-view": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-ak-v3-field-of-view"
+    ]
+  },
+  "irts-ak-v3-channels": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-ak-v3-channels"
+    ]
+  },
+  "izze-irts-sp-v2": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "izze-irts-sp-v2"
+    ]
+  },
+  "izze-irts-v3": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "izze-irts-v3"
+    ]
+  },
+  "irts-v3-brakes-temperature-update-rate": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-v3-brakes-temperature-update-rate"
+    ]
+  },
+  "irts-v3-brakes-temperature-channels": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-v3-brakes-temperature-channels"
+    ]
+  },
+  "penny-giles-sls095": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "penny-giles-sls095"
+    ]
+  },
+  "penny-giles-sls130": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "penny-giles-sls130"
+    ]
+  },
+  "keller-21y": {
+    "market_areas_contatti": [
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Industry 4.0",
+      "Mechanical Design"
+    ],
+    "prodotti_contatti": [
+      "keller-21y"
+    ]
+  },
+  "penny-giles-sls190": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "penny-giles-sls190"
+    ]
+  },
+  "penny-giles-mls130": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "penny-giles-mls130"
+    ]
+  },
+  "penny-giles-sls320": {
+    "market_areas_contatti": [
+      "Manufacturing",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "penny-giles-sls320"
+    ]
+  },
+  "curtisswright-srh301-srh302": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "curtisswright-srh301-srh302"
+    ]
+  },
+  "curtisswright-nrh300dp-nrh305dr": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "curtisswright-nrh300dp-nrh305dr"
+    ]
+  },
+  "curtisswright-tps280dp": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "curtisswright-tps280dp"
+    ]
+  },
+  "keller-21c": {
+    "market_areas_contatti": [
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Industry 4.0",
+      "Mechanical Design"
+    ],
+    "prodotti_contatti": [
+      "keller-21c"
+    ]
+  },
+  "izze-irts-v3-tyres": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "izze-irts-v3-tyres"
+    ]
+  },
+  "sls095-mechanical-stroke": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls095-mechanical-stroke"
+    ]
+  },
+  "sls095-mounting-option": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls095-mounting-option"
+    ]
+  },
+  "sls095-option-kit": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls095-option-kit"
+    ]
+  },
+  "sls130-mechanical-stroke": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls130-mechanical-stroke"
+    ]
+  },
+  "sls130-design": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls130-design"
+    ]
+  },
+  "sls130-sealing": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls130-sealing"
+    ]
+  },
+  "21y-pressure-kind": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21y-pressure-kind"
+    ]
+  },
+  "21y-pa-pressure-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21y-pa-pressure-range"
+    ]
+  },
+  "21y-paa-pressure-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21y-paa-pressure-range"
+    ]
+  },
+  "21y-pr-pressure-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21y-pr-pressure-range"
+    ]
+  },
+  "sls190-mechanical-stroke": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls190-mechanical-stroke"
+    ]
+  },
+  "sls190-sealing": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls190-sealing"
+    ]
+  },
+  "sls190-design": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls190-design"
+    ]
+  },
+  "sls190-cable-socket": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls190-cable-socket"
+    ]
+  },
+  "sls190-protective-sleeve": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls190-protective-sleeve"
+    ]
+  },
+  "sls095-sealing": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls095-sealing"
+    ]
+  },
+  "sls130-cable-socket": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls130-cable-socket"
+    ]
+  },
+  "sls130-protective-sleeve": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls130-protective-sleeve"
+    ]
+  },
+  "sls130-option-kit": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls130-option-kit"
+    ]
+  },
+  "sls130-option-quick-release-kit": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls130-option-quick-release-kit"
+    ]
+  },
+  "sls190-option-kit": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls190-option-kit"
+    ]
+  },
+  "mls130-mechanical-stroke": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "mls130-mechanical-stroke"
+    ]
+  },
+  "mls130-mounting-option": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "mls130-mounting-option"
+    ]
+  },
+  "mls130-protective-sleeve": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "mls130-protective-sleeve"
+    ]
+  },
+  "sls320-mechanical-stroke": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls320-mechanical-stroke"
+    ]
+  },
+  "sls320-design": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls320-design"
+    ]
+  },
+  "sls320-sealing": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls320-sealing"
+    ]
+  },
+  "sls320-cable-socket": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls320-cable-socket"
+    ]
+  },
+  "sls320-protective-sleeve": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls320-protective-sleeve"
+    ]
+  },
+  "sls320-option-kit": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "sls320-option-kit"
+    ]
+  },
+  "gras-12bc-12bf-12bd": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "gras-12bc-12bf-12bd"
+    ]
+  },
+  "srh30y-output-channels": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh30y-output-channels"
+    ]
+  },
+  "nrh300-5-measurement-angle": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "nrh300-5-measurement-angle"
+    ]
+  },
+  "srh30y-output": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh30y-output"
+    ]
+  },
+  "srh301-directions": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh301-directions"
+    ]
+  },
+  "srh302-directions": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh302-directions"
+    ]
+  },
+  "srh30y-shaft-style": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh30y-shaft-style"
+    ]
+  },
+  "srh30y-cable-length": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh30y-cable-length"
+    ]
+  },
+  "srh30y-connector": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh30y-connector"
+    ]
+  },
+  "nrh300-5_families": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "nrh300-5_families"
+    ]
+  },
+  "nrh300-5-output": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "nrh300-5-output"
+    ]
+  },
+  "nrh300-5-directions": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "nrh300-5-directions"
+    ]
+  },
+  "nrh300-5-magnet": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "nrh300-5-magnet"
+    ]
+  },
+  "nrh300-5-cable-length": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "nrh300-5-cable-length"
+    ]
+  },
+  "tps280dp-output": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "tps280dp-output"
+    ]
+  },
+  "tps280dp-directions": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "tps280dp-directions"
+    ]
+  },
+  "tps280dp-cable-length": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "tps280dp-cable-length"
+    ]
+  },
+  "tps280dp-connector": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "tps280dp-connector"
+    ]
+  },
+  "21y-media-connection": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21y-media-connection"
+    ]
+  },
+  "21y-electrical-connection": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21y-electrical-connection"
+    ]
+  },
+  "21y-output-signal": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21y-output-signal"
+    ]
+  },
+  "21c-pressure-kind": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21c-pressure-kind"
+    ]
+  },
+  "21c-pa-pressure-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21c-pa-pressure-range"
+    ]
+  },
+  "21c-paa-pressure-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21c-paa-pressure-range"
+    ]
+  },
+  "21c-pr-pressure-range": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21c-pr-pressure-range"
+    ]
+  },
+  "21c-media-connection": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21c-media-connection"
+    ]
+  },
+  "21c-output-signal": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21c-output-signal"
+    ]
+  },
+  "21c-electrical-connection": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "21c-electrical-connection"
+    ]
+  },
+  "irts-v3-temperature-channels": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-v3-temperature-channels"
+    ]
+  },
+  "irts-v3-field-of-view": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-v3-field-of-view"
+    ]
+  },
+  "irts-v3-update-rate": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "irts-v3-update-rate"
+    ]
+  },
+  "tps280dp-measurement-angle": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "tps280dp-measurement-angle"
+    ]
+  },
+  "srh301-srh302-measurement-angle": {
+    "market_areas_contatti": [],
+    "services_contatti": [],
+    "prodotti_contatti": [
+      "srh301-srh302-measurement-angle"
+    ]
+  },
+  "gras-42ab": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-42ab"
+    ]
+  },
+  "curtisswright-srh280p-srh280dp": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "curtisswright-srh280p-srh280dp"
+    ]
+  },
+  "gras-46ae": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46ae"
+    ]
+  },
+  "gras-46af": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46af"
+    ]
+  },
+  "gras-46ar": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46ar"
+    ]
+  },
+  "gras-46ag": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46ag"
+    ]
+  },
+  "gras-46ao": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46ao"
+    ]
+  },
+  "gras-46aq": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46aq"
+    ]
+  },
+  "gras-46be": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46be"
+    ]
+  },
+  "gras-46dd": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46dd"
+    ]
+  },
+  "gras-46dd-fv": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-46dd-fv"
+    ]
+  },
+  "gras-42ag": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-42ag"
+    ]
+  },
+  "gras-12ad": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "gras-12ad"
+    ]
+  },
+  "gras-12ar": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH",
+      "Vehicle Dynamic"
+    ],
+    "prodotti_contatti": [
+      "gras-12ar"
+    ]
+  },
+  "gras-43af-s1": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-43af-s1"
+    ]
+  },
+  "gras-ra0113": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-ra0113"
+    ]
+  },
+  "gras-ra0114": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-ra0114"
+    ]
+  },
+  "gras-40ag": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-40ag"
+    ]
+  },
+  "gras-26ab": {
+    "market_areas_contatti": [
+      "Aerospace",
+      "Automotive",
+      "Manufacturing",
+      "Motorsport",
+      "Transportation"
+    ],
+    "services_contatti": [
+      "Acoustics",
+      "Data Acquisition",
+      "Design",
+      "Engineering",
+      "Mechanical Design",
+      "NVH"
+    ],
+    "prodotti_contatti": [
+      "gras-26ab"
+    ]
+  }
+}

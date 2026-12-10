@@ -1,0 +1,3501 @@
+[
+  {
+    "Keywords": "Academic Research, academic_research",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Acoustics, acoustics",
+    "market_areas": "Automotive, Manufacturing, Transportation",
+    "services": "Acoustics, NVH",
+    "products": "ACOUSTICS"
+  },
+  {
+    "Keywords": "Advanced Analytics, advanced_analytics",
+    "market_areas": "Manufacturing, Aerospace",
+    "services": "Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Advanced Manufacturing, advanced_manufacturing",
+    "market_areas": "Manufacturing, Automotive, Motorsport",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Aerospace & Defense, aerospace_defense",
+    "market_areas": "Aerospace",
+    "services": "Engineering, Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Aerospace Manufacturing, aerospace_manufacturing",
+    "market_areas": "Aerospace, Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "ACQUISITION SYSTEMS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "After Sales Service, after_sales_service",
+    "market_areas": "Manufacturing, Transportation",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Agricultural Equipment, agricultural_equipment",
+    "market_areas": "Manufacturing, Transportation",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Agriculture, agriculture",
+    "market_areas": "Manufacturing, Transportation",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Aircraft, aircraft",
+    "market_areas": "Aerospace",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Ammunition, ammunition",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Analytics, analytics",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Analytics & Reporting, analytics_reporting",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Data Acquisition",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "APIs, apis",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Application Development, application_development",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Artificial Intelligence, artificial_intelligence",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Assessments Services, assessments_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Asset Based Lending, asset_based_lending",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Asset Recovery, asset_recovery",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Audio Accessibility, audio_accessibility",
+    "market_areas": "Automotive, Manufacturing",
+    "services": "Acoustics",
+    "products": "ACOUSTICS"
+  },
+  {
+    "Keywords": "Auditing, auditing",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Auto Dealership, auto_dealership",
+    "market_areas": "Automotive, Aerospace",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Auto Parts, auto_parts",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Automation, automation",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Automobile Dealers, automobile_dealers",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Automotive Financing, automotive_financing",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Automotive Maintenance, automotive_maintenance",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Automotive Services, automotive_services",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Autonomous Vehicles, autonomous_vehicles",
+    "market_areas": "Automotive, Transportation",
+    "services": "Vehicle Dynamics, Data Acquisition",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Aviation, aviation",
+    "market_areas": "Aerospace",
+    "services": "Engineering, Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Aviation Components, aviation_components",
+    "market_areas": "Aerospace",
+    "services": "Engineering, Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "B2B, b2b",
+    "market_areas": "Manufacturing, Transportation",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Bathroom Accessories, bathroom_accessories",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Batteries, batteries",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Berry, berry",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Box, box",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Brake System, brake_system",
+    "market_areas": "Automotive, Motorsport",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Brand Management, brand_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Breakfast Cereal, breakfast_cereal",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Buffets, buffets",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Business Center, business_center",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Business Formation, business_formation",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Business Growth, business_growth",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Business Partnerships, business_partnerships",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Cable Networks, cable_networks",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Cacao, cacao",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Call Center, call_center",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Canned Soups, canned_soups",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Car Washes, car_washes",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Cellular, cellular",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Cemeteries, cemeteries",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Chemical Products, chemical_products",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Cinemas, cinemas",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACOUSTICS"
+  },
+  {
+    "Keywords": "Civic Engagement, civic_engagement",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Clearinghouse, clearinghouse",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Climate Change, climate_change",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Clinical Care, clinical_care",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Clothing, clothing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Cloud Services, cloud_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Cloud Solutions, cloud_solutions",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "CNC Machinery, cnc_machinery",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Coffee, coffee",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Colleges, colleges",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Commercial Bakeries, commercial_bakeries",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Commercial Construction, commercial_construction",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Commercial Property, commercial_property",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Commercial Services, commercial_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Commodity, commodity",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Communication Strategy, communication_strategy",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Communication Systems, communication_systems",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Communications, communications",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Community Housing, community_housing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Competitions, competitions",
+    "market_areas": "Motorsport, Automotive",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Compost, compost",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Computer Hardware, computer_hardware",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Computer Programming, computer_programming",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Computer Science, computer_science",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Computers, computers",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Conferences, conferences",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Construction, construction",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Consulates, consulates",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Consultancy, consultancy",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Consulting, consulting",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Consumer Staples, consumer_staples",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Container, container",
+    "market_areas": "Transportation",
+    "services": "Engineering, Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Content Management, content_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Contract Management, contract_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Contract Research, contract_research",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Contracting Services, contracting_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Corn, corn",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Correctional Institutions, correctional_institutions",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Cracker, cracker",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Credit Intermediation, credit_intermediation",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Crisis Management, crisis_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Cross-Channel Marketing, crosschannel_marketing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Custom Apparel, custom_apparel",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Customer Loyalty Program, customer_loyalty_program",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Cutlery, cutlery",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Daily Deals, daily_deals",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Dance, dance",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Data & Analytics, data_analytics",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Data-Driven Marketing, datadriven_marketing",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition, Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Debt Management, debt_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Decorating, decorating",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Dentists, dentists",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Design and Architectural Services, design_and_architectural_services",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Distilleries, distilleries",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Distribution, distribution",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Dried, dried",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Drycleaning, drycleaning",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Education, education",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Education & Training, education_training",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Education Services, education_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Electric Lighting, electric_lighting",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Electric Power, electric_power",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Electric Vehicles, electric_vehicles",
+    "market_areas": "Automotive",
+    "services": "Vehicle Dynamics, Data Acquisition",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Electrical, electrical",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Electrical Installations, electrical_installations",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Electrical Maintenance, electrical_maintenance",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Electrical Services, electrical_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Electrical Supplies, electrical_supplies",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Electricity Production, electricity_production",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Electrodes, electrodes",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Electronic Parts, electronic_parts",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Electronics, electronics",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Electronics Repair, electronics_repair",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Elevators, elevators",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Energy, energy",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Energy & Utilities, energy_utilities",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Energy Access, energy_access",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Energy Analysis, energy_analysis",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation",
+    "services": "Engineering, Industry 4.0",
+    "products": "PRESSURE, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Energy Exploration, energy_exploration",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Engine Equipment, engine_equipment",
+    "market_areas": "Automotive",
+    "services": "Engineering, NVH, Vehicle Dynamics, Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Engineering, engineering",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Engines, engines",
+    "market_areas": "Automotive",
+    "services": "Engineering, NVH, Vehicle Dynamics, Mechanical Design, Data Acquisition",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Enterprise, enterprise",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Enterprise Solutions, enterprise_solutions",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Environment, environment",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "TEMPERATURE, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Ethyl Alcohol, ethyl_alcohol",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Events, events",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Excavating, excavating",
+    "market_areas": "Transportation",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Excellent Service, excellent_service",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Exchanges, exchanges",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Exclusive Products, exclusive_products",
+    "market_areas": "Manufacturing, Automotive",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Experienced Professionals, experienced_professionals",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Expertise, expertise",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Acoustics, Data Acquisition, Industry 4.0, NVH, Vehicle Dynamics, Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Explosives, explosives",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Exterior Lighting, exterior_lighting",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Extract, extract",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Facilities, facilities",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Facilities Management, facilities_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Farming, farming",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Fast Turnaround, fast_turnaround",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Ferrous Metal, ferrous_metal",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Fiber, fiber",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Filtration Systems, filtration_systems",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Fire Prevention, fire_prevention",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Firearms, firearms",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Flavoring, flavoring",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Flavorings, flavorings",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Flight, flight",
+    "market_areas": "Aerospace",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Fluid Control, fluid_control",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Fluid Milk, fluid_milk",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Foil Stamping, foil_stamping",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Food, food",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Food & Beverage Industry, food_beverage_industry",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Food and Beverage Distribution, food_and_beverage_distribution",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Food Ingredients, food_ingredients",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Food Manufacturing, food_manufacturing",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Food Production, food_production",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Food Products, food_products",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Food, Beverage & Tobacco, food_beverage_tobacco",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition, Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Forestry, forestry",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Fossil Fuel, fossil_fuel",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Foundries, foundries",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Freight Management, freight_management",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Frozen Dessert, frozen_dessert",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Frozen Fruit, frozen_fruit",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Fruit, fruit",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Fuel, fuel",
+    "market_areas": "Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Furnace, furnace",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Gasket, gasket",
+    "market_areas": "Automotive",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Gasoline, gasoline",
+    "market_areas": "Automotive",
+    "services": "Vehicle Dynamics, NVH, Acoustics, Data Acquisition",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "General Medical, general_medical",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Generator, generator",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Geodetic, geodetic",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Geophysical, geophysical",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Glass, glass",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Glass Products, glass_products",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Glazing, glazing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Government Contracting, government_contracting",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Grain, grain",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Grain Elevators, grain_elevators",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Graphite, graphite",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Grease, grease",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Grinding Wheels, grinding_wheels",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Ground Transportation, ground_transportation",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Gypsum, gypsum",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Handtools, handtools",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Harbor, harbor",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Hardware Development, hardware_development",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Health & Safety, health_safety",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Healthcare Monitoring, healthcare_monitoring",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Healthcare Products, healthcare_products",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Heat Exchanger, heat_exchanger",
+    "market_areas": "Manufacturing, Automotive, Transportation",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Heating & Cooling, heating_cooling",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Higher Education, higher_education",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Highway Construction, highway_construction",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Hoses, hoses",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "HVAC, hvac",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Hydraulics, hydraulics",
+    "market_areas": "Manufacturing, Automotive",
+    "services": "Engineering, Data Acquisition, Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Hydrocarbons, hydrocarbons",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Hydroelectric, hydroelectric",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "In-Vitro, invitro",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Incinerators, incinerators",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Industrial Distribution, industrial_distribution",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Industrial Equipment, industrial_equipment",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Industrial Gas, industrial_gas",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Industrial Sand, industrial_sand",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Industrial Services, industrial_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Industrials & Manufacturing, industrials_manufacturing",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Information Technology & Services, information_technology_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Infrastructure, infrastructure",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Inorganic Chemical, inorganic_chemical",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Insights & Analytics, insights_analytics",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Inspection Services, inspection_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Installation Services, installation_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Insulation, insulation",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Integrated Circuits, integrated_circuits",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Integration Services, integration_services",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Intellectual Property, intellectual_property",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "International Business, international_business",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "International Trade, international_trade",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Internet, internet",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Internet of Things, internet_of_things",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Internet Services, internet_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Internet Software & Services, internet_software_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Inventory, inventory",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Inventory Management, inventory_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "iOS Development, ios_development",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Iron, iron",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "IT Architecture, it_architecture",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "IT Management, it_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "IT Solutions, it_solutions",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Kaolin, kaolin",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Kidney Dialysis, kidney_dialysis",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Knowledge Base, knowledge_base",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Labeling, labeling",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Laboratory Instrument, laboratory_instrument",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Laboratory Services, laboratory_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Landfill, landfill",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Laser Scanning, laser_scanning",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Laser Treatment, laser_treatment",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Lead, lead",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "LEED, leed",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Legacy Systems, legacy_systems",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Licensing, licensing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Life Sciences, life_sciences",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Light Gauge, light_gauge",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Lighting, lighting",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Lignite, lignite",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Lime Manufacturing, lime_manufacturing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Limestone, limestone",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Logging, logging",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Logistics, logistics",
+    "market_areas": "Transportation",
+    "services": "Data Acquisition",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Low & No Code, low_no_code",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Lubricating Oil, lubricating_oil",
+    "market_areas": "Automotive",
+    "services": "Engineering, Data Acquisition, Industry 4.0, Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Lubrication, lubrication",
+    "market_areas": "Automotive, Aerospace, Motorsport",
+    "services": "Engineering, Data Acquisition, Industry 4.0, Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Machine Learning, machine_learning",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Machine Shops, machine_shops",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Machine Tools, machine_tools",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Machinery, machinery",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Maintenance, maintenance",
+    "market_areas": "Manufacturing, Aerospace",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Managed Services, managed_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Management Services, management_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Manufacturing, manufacturing",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Mapping, mapping",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Marinas, marinas",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Marine Services, marine_services",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Maritime, maritime",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Material Handling, material_handling",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Materials Recovery, materials_recovery",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Materials Testing, materials_testing",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Motorsport",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Mechanical Engineering, mechanical_engineering",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Mechanical Services, mechanical_services",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Medical Devices, medical_devices",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Medical Diagnostics, medical_diagnostics",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Medical Imaging, medical_imaging",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Medical Laboratories, medical_laboratories",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Medical Supplies, medical_supplies",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Medicine, medicine",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Medicines, medicines",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "MedTech, medtech",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Metal Can, metal_can",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Metal Coating, metal_coating",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Metal Container, metal_container",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Metal Fabrication, metal_fabrication",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Metal Heat Treating, metal_heat_treating",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Metal Manufacturing, metal_manufacturing",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "INDUSTRY 4.0, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Metal Ore, metal_ore",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Metal Tank, metal_tank",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Metal Valve Manufacturing, metal_valve_manufacturing",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "INDUSTRY 4.0, PRESSURE"
+  },
+  {
+    "Keywords": "Metal Work, metal_work",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Metals, metals",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Metals and Alloys, metals_and_alloys",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Military, military",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Mills, mills",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Mineral Ore, mineral_ore",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Mining, mining",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Mining & Metals, mining_metals",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Mobile, mobile",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Mobile App Development, mobile_app_development",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Mobile Communication, mobile_communication",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Mobile Technologies, mobile_technologies",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Monitoring Services, monitoring_services",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Monitoring Systems, monitoring_systems",
+    "market_areas": "Manufacturing, Aerospace, Automotive, Transportation, Motorsport",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Motor and Generator, motor_and_generator",
+    "market_areas": "Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "PRESSURE, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Motor Vehicle, motor_vehicle",
+    "market_areas": "Automotive, Transportation, Motorsport",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Motor Vehicle Parts, motor_vehicle_parts",
+    "market_areas": "Automotive, Transportation, Motorsport",
+    "services": "Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Motorcycle, motorcycle",
+    "market_areas": "Automotive, Motorsport",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Motorcycles, motorcycles",
+    "market_areas": "Automotive, Motorsport",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Nanotechnology, nanotechnology",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "National Security, national_security",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Natural Gas, natural_gas",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Navigation, navigation",
+    "market_areas": "Aerospace, Automotive",
+    "services": "Vehicle Dynamics, Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Navigation Systems, navigation_systems",
+    "market_areas": "Aerospace, Automotive",
+    "services": "Vehicle Dynamics, Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Navigational Services, navigational_services",
+    "market_areas": "Aerospace, Automotive",
+    "services": "Vehicle Dynamics, Data Acquisition",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Network Management, network_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Networking, networking",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Nickel, nickel",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Nonferrous Metal, nonferrous_metal",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Nonmetallic Mineral Manufacturing, nonmetallic_mineral_manufacturing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Nonmetallic Minerals, nonmetallic_minerals",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "OEM, oem",
+    "market_areas": "Automotive, Motorsport, Aerospace",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Off-Road Vehicles, offroad_vehicles",
+    "market_areas": "Automotive, Transportation, Motorsport",
+    "services": "Vehicle Dynamics, Data Acquisition, NVH, Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Oil & Gas, oil_gas",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Oils, oils",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Operations and Workflow, operations_and_workflow",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0",
+    "products_name": "IN"
+  },
+  {
+    "Keywords": "Ophthalmic Equipment, ophthalmic_equipment",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Ophthalmic Goods, ophthalmic_goods",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Optical Goods, optical_goods",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Organic Products, organic_products",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Outdoor Power Equipment, outdoor_power_equipment",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Outdoor Structures & Accessories, outdoor_structures_accessories",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Packaging, packaging",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Packaging & Containers, packaging_containers",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "PRESSURE, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Paint, paint",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Painting, painting",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Pallet, pallet",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Paper, paper",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Paper & Forest Products, paper_forest_products",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Paper Bag, paper_bag",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Paper Goods, paper_goods",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Paper Machinery, paper_machinery",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Paper Mills, paper_mills",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Paperboard, paperboard",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Parking, parking",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Parking Management, parking_management",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Particleboard, particleboard",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Passenger, passenger",
+    "market_areas": "Transportation",
+    "services": "Engineering, Vehicle Dynamics, NVH",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Passenger Car, passenger_car",
+    "market_areas": "Automotive",
+    "services": "Vehicle Dynamics, NVH, Data Acquisition, Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Performance Coaching, performance_coaching",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Perishable, perishable",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Pesticide, pesticide",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Pharmaceuticals, pharmaceuticals",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Pharmacy, pharmacy",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Phosphate Rock, phosphate_rock",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Physical Sciences, physical_sciences",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Pig Farming, pig_farming",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Pigment, pigment",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Pipe Manufacturing, pipe_manufacturing",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "INDUSTRY 4.0, PRESSURE"
+  },
+  {
+    "Keywords": "Pipeline, pipeline",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Planing, planing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Plant-based Products, plantbased_products",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Planting, planting",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Plastic Bags, plastic_bags",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Plastic Bottles, plastic_bottles",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Plastic Products, plastic_products",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Plastics, plastics",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Pneumatics and Compressors, pneumatics_and_compressors",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Police, police",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Police Protection, police_protection",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Port, port",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Postharvest, postharvest",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Potash, potash",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Potato, potato",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Power Boiler, power_boiler",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Power Distribution, power_distribution",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, PRESSURE"
+  },
+  {
+    "Keywords": "Power Generation, power_generation",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Power Lines, power_lines",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Power Supplies, power_supplies",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Power Train, power_train",
+    "market_areas": "Automotive",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Power Transmission, power_transmission",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Precious Metals, precious_metals",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Precision Engineering, precision_engineering",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Prefabricated, prefabricated",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Prepared Food, prepared_food",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Process Improvement, process_improvement",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Product Management, product_management",
+    "market_areas": "Manufacturing, Automotive",
+    "services": "Engineering, Data Acquisition, Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Production, production",
+    "market_areas": "Manufacturing, Automotive",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Production Management, production_management",
+    "market_areas": "Manufacturing, Automotive, Aerospace",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Project Management, project_management",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Propulsion, propulsion",
+    "market_areas": "Aerospace, Transportation",
+    "services": "NVH, Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Prosecution, prosecution",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Protection Products and Services, protection_products_and_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Protective Equipment, protective_equipment",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Pulp Mills, pulp_mills",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Pumping Equipment, pumping_equipment",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Pumps, pumps",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Racetracks, racetracks",
+    "market_areas": "Motorsport",
+    "services": "Vehicle Dynamics, Data Acquisition, Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Racing Sports, racing_sports",
+    "market_areas": "Motorsport",
+    "services": "Vehicle Dynamics, Data Acquisition, Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Radio Networks, radio_networks",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Rail, rail",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Railroads, railroads",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Railway, railway",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Recreational Vehicle, recreational_vehicle",
+    "market_areas": "Automotive",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Recycling, recycling",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Refineries, refineries",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Refining, refining",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Refractory Minerals, refractory_minerals",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Refrigeration, refrigeration",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Regulation, regulation",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Regulatory Affairs, regulatory_affairs",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Remediation Services, remediation_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Remote Collaboration, remote_collaboration",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Renewable and Alternative Energy, renewable_and_alternative_energy",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Renewable Energy, renewable_energy",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Renewables & Environment, renewables_environment",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "TEMPERATURE, STRENGTH & TORQUE, PRESSURE"
+  },
+  {
+    "Keywords": "Repair & Maintenance, repair_maintenance",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Replacement, replacement",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Research, research",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Data Acquisition, Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Research & Consulting Services, research_consulting_services",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Data Acquisition, Mechanical Design",
+    "products": "INDUSTRY 4.0, ACQUISITION SYSTEMS, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Research & Innovation, research_innovation",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Data Acquisition, Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Research Services, research_services",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Data Acquisition, Mechanical Design",
+    "products": "ACQUISITION SYSTEMS, VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Resin, resin",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Restoration Services, restoration_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Ridesharing, ridesharing",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Risk Analysis, risk_analysis",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Road Services, road_services",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Rubber Products, rubber_products",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "RV, rv",
+    "market_areas": "Automotive",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "SaaS, saas",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Safety & Security, safety_security",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Safety Audits, safety_audits",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Sand, sand",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Sandpaper, sandpaper",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Sanitary Paper, sanitary_paper",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Sanitation, sanitation",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Sanitization Services, sanitization_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Satellite, satellite",
+    "market_areas": "Aerospace",
+    "services": "Engineering, Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Sawmills, sawmills",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Scales, scales",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Schedule Management, schedule_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Scheduled Freight, scheduled_freight",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Scientific, scientific",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Acoustics, Data Acquisition, Industry 4.0, NVH, Vehicle Dynamics, Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Scientific & Academic Research, scientific_academic_research",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Secondary Market, secondary_market",
+    "market_areas": "Manufacturing, Automotive, Motorsport",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Security, security",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Security and Alarm Systems, security_and_alarm_systems",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Security Services, security_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, ACQUISITION SYSTEMS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Sensors, sensors",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Service Centers, service_centers",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Services, services",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Acoustics, Data Acquisition, Industry 4.0, NVH, Vehicle Dynamics, Mechanical Design",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Servicing, servicing",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering, Acoustics, Data Acquisition, Industry 4.0, NVH, Vehicle Dynamics, Mechanical Design",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Sewage, sewage",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Sewer, sewer",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Ship Building, ship_building",
+    "market_areas": "Transportation",
+    "services": "Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Shipbuilding, shipbuilding",
+    "market_areas": "Transportation",
+    "services": "Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Shipping, shipping",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Shipping & Logistics, shipping_logistics",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Skills Development, skills_development",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Smart Infrastructure, smart_infrastructure",
+    "market_areas": "Manufacturing",
+    "services": "Industry 4.0",
+    "products": "STRENGTH & TORQUE, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Software, software",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Software Development, software_development",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Software Installation, software_installation",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Software Testing, software_testing",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Solar Energy, solar_energy",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Solid Waste, solid_waste",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Sound Recording, sound_recording",
+    "market_areas": "Manufacturing, Automotive",
+    "services": "Acoustics, Data Acquisition",
+    "products": "ACOUSTICS"
+  },
+  {
+    "Keywords": "Sourcing, sourcing",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Space Exploration, space_exploration",
+    "market_areas": "Aerospace",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Space Research, space_research",
+    "market_areas": "Aerospace",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Space Vehicles, space_vehicles",
+    "market_areas": "Aerospace, Automotive, Transportation",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Specialty Canning, specialty_canning",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Speech, speech",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACOUSTICS"
+  },
+  {
+    "Keywords": "Sporting Goods, sporting_goods",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "VEHICLE DYNAMICS, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Sports, sports",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Spring and Wire, spring_and_wire",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Starch, starch",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Startups, startups",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Steam, steam",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "TEMPERATURE"
+  },
+  {
+    "Keywords": "Steel Wire, steel_wire",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Steering, steering",
+    "market_areas": "Automotive, Transportation, Motorsport",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Stone Work, stone_work",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Storage Device, storage_device",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Storage Services, storage_services",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Storage Tanks, storage_tanks",
+    "market_areas": "Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Strategic Planning, strategic_planning",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Streaming Services, streaming_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Structural Members, structural_members",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Structural Metal, structural_metal",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Studios, studios",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACOUSTICS"
+  },
+  {
+    "Keywords": "Subway, subway",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Supplier Management, supplier_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Suppliers, suppliers",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Supply Chain Solutions, supply_chain_solutions",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Support, support",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Support Services, support_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Surgery, surgery",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Surveying, surveying",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "VEHICLE DYNAMICS, ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Sustainability, sustainability",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation",
+    "services": "Data Acquisition, Industry 4.0, Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Switchboard, switchboard",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Synthetic Rubber, synthetic_rubber",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "System Monitoring, system_monitoring",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Tape Recorders, tape_recorders",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACOUSTICS"
+  },
+  {
+    "Keywords": "Tech Accessories, tech_accessories",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Tech Innovation, tech_innovation",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Technical Services, technical_services",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Technology, technology",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Technology Consulting, technology_consulting",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Telecom, telecom",
+    "market_areas": "Manufacturing, Aerospace, Transportation, Automotive",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Telecommunications, telecommunications",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Telemedicine, telemedicine",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Temperature-Controlled Services, temperature_controlled_services",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0, TEMPERATURE"
+  },
+  {
+    "Keywords": "Testing & Analysis, testing_analysis",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Textile Mills, textile_mills",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Textiles, textiles",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Therapeutics, therapeutics",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Threat Detection, threat_detection",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Tidal, tidal",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Tile, tile",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Tires, tires",
+    "market_areas": "Automotive, Motorsport, Transportation",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Tobacco, tobacco",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition, Industry 4.0, Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Tools, tools",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Topographic, topographic",
+    "market_areas": "Manufacturing",
+    "services": "Data Acquisition",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Trailers, trailers",
+    "market_areas": "Transportation",
+    "services": "Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Training, training",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Training & Workshops, training_workshops",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Transit Systems, transit_systems",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Transmission, transmission",
+    "market_areas": "Automotive, Transportation, Motorsport",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Transportation, transportation",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Travel Trailer, travel_trailer",
+    "market_areas": "Transportation",
+    "services": "Vehicle Dynamics, Data Acquisition",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Tree Nut, tree_nut",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Tree Production, tree_production",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Truck, truck",
+    "market_areas": "Transportation, Automotive",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Truck Trailer, truck_trailer",
+    "market_areas": "Transportation, Automotive",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Trucking, trucking",
+    "market_areas": "Transportation, Automotive",
+    "services": "Vehicle Dynamics",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Truss, truss",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Turbine, turbine",
+    "market_areas": "Manufacturing, Aerospace",
+    "services": "Engineering, Data Acquisition, Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "UI/UX Design, ui_ux_design",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Uranium, uranium",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Urban Planning, urban_planning",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Urban Transit, urban_transit",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Utilities, utilities",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Utility Trailer, utility_trailer",
+    "market_areas": "Transportation, Manufacturing",
+    "services": "Mechanical Design",
+    "products": "VEHICLE DYNAMICS"
+  },
+  {
+    "Keywords": "Valves, valves",
+    "market_areas": "Manufacturing, Automotive, Aerospace, Transportation, Motorsport",
+    "services": "Mechanical Design",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Vanadium, vanadium",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Varnish, varnish",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Vending, vending",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Veneer, veneer",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Veterinary, veterinary",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Video Security, video_security",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Visual Design, Multimedia Design, visual_design_multimedia_design",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Warehousing, warehousing",
+    "market_areas": "Transportation",
+    "services": "Industry 4.0",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Waste Management, waste_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Water, water",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Water Management, water_management",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Water Transportation, water_transportation",
+    "market_areas": "Transportation",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, PRESSURE"
+  },
+  {
+    "Keywords": "Weapons, weapons",
+    "market_areas": "Manufacturing",
+    "services": "Engineering, Data Acquisition",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Web Services & Apps, web_services_apps",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "VEHICLE DYNAMICS, INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Welding Equipment, welding_equipment",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Wholesale, wholesale",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Wind, wind",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "PRESSURE"
+  },
+  {
+    "Keywords": "Winery, winery",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Wire, wire",
+    "market_areas": "Manufacturing, Aerospace, Motorsport",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Wired, wired",
+    "market_areas": "Manufacturing, Aerospace, Motorsport",
+    "services": "Mechanical Design",
+    "products": "STRENGTH & TORQUE, ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Wireless, wireless",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE, ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Wireless Communications, wireless_communications",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS, STRENGTH & TORQUE"
+  },
+  {
+    "Keywords": "Wiring Device, wiring_device",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Wiring Supplies, wiring_supplies",
+    "market_areas": "Manufacturing",
+    "services": "Mechanical Design",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Wood Chips, wood_chips",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "INDUSTRY 4.0"
+  },
+  {
+    "Keywords": "Worker Safety, worker_safety",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "ACQUISITION SYSTEMS"
+  },
+  {
+    "Keywords": "Zinc, zinc",
+    "market_areas": "Manufacturing",
+    "services": "Engineering",
+    "products": "STRENGTH & TORQUE"
+  }
+]
