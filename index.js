@@ -883,7 +883,7 @@ elevenSocket.on("message", async(msg) => {
 // -------------------
 
 server.listen(3000, () => {
-  console.log("🚀 Server running on port 3000");
+  console.log("🚀 Server running on port 3000 from update");
 /*
   if (process.env.GRAPH_REPLY_POLL_ENABLED !== "false") {  
  startReplyPoller();  // temporary stopped - please enable to get mails.
