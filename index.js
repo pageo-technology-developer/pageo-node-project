@@ -874,7 +874,7 @@ elevenSocket.on("message", async(msg) => {
   });
 
   elevenSocket.on("error", (err) => {
-    console.error("ElevenLabs error:", err.message);
+    console.error("ElevenLabs error here:", err.message);
   });
 });
 
