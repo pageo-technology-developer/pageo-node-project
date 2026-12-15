@@ -232,7 +232,14 @@ async function getCompleteContacts(limit = 10, { skipFirstMailSent = true } = {}
           //operator: "NOT_HAS_PROPERTY"
              operator: "EQ",
            value: "no"
-        }
+        },
+        {
+          propertyName: "lead_review_status",
+          //operator: "NOT_HAS_PROPERTY"
+             operator: "EQ",
+           value: "PENDING_REVIEW"
+        },
+        
       ]
 //'satheesh@sankar.com','dineshk@gail.co.in','sb@uceindia.com','srivatsa@rapido.bike'
 // wagner.kramer@ngi.com.br mrocha@mpsc.mp.br daniela.soares@stella.com.br 
