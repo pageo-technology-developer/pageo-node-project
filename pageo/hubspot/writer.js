@@ -172,7 +172,7 @@ updates.backfill_status = 'complete';
     enrichmentScore >= 60 &&
     !ep.first_email_sent
   ) {
-    updates.lead_review_status = 'PENDING_REVIEW';  // now we are directly sending  so it is set  to SENT instead of pending_review
+    updates.lead_review_status = 'SENT';  // now we are directly sending  so it is set  to SENT instead of pending_review
   }
 
   // Forced properties for brand-new contacts only (e.g. alternate-contact create).

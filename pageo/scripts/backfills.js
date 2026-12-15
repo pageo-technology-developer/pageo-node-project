@@ -233,13 +233,13 @@ async function getCompleteContacts(limit = 10, { skipFirstMailSent = true } = {}
       // ]
 //'satheesh@sankar.com','dineshk@gail.co.in','sb@uceindia.com','srivatsa@rapido.bike'
 // wagner.kramer@ngi.com.br mrocha@mpsc.mp.br daniela.soares@stella.com.br 
-      filters: [
-                  {
-                    propertyName: "email",
-                    operator: "EQ",
-                    value: "bganong@ganong.com"
-                  }
-                ] 
+      // filters: [
+      //             {
+      //               propertyName: "email",
+      //               operator: "EQ",
+      //               value: "bganong@ganong.com"
+      //             }
+      //           ] 
     } 
   ]; 
 
@@ -481,8 +481,8 @@ else{
       }
     };
     info(`${label} EMAIL_SKIPPED_ALREADY_SENT`, emailResult);
- } else if (isEligibleForFirstEmail(enriched) && contact.properties?.lead_review_status == 'APPROVED') {
-//} else if (isEligibleForFirstEmail(enriched) ) {
+ //} else if (isEligibleForFirstEmail(enriched) && contact.properties?.lead_review_status == 'APPROVED') {
+} else if (isEligibleForFirstEmail(enriched) ) {
     stageStart = Date.now();
     try { 
       emailResult = await sendFirstEmail(enriched, emailTimeoutMs);
