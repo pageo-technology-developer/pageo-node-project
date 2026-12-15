@@ -40,7 +40,7 @@ const AGENT_BY_LANGUAGE_PREFIX = {
   'zh-chs': 'Sining Ling - sining.ling@pageotech.com',
   'zh-cht': 'Chenghan Lu - chenghan.lu@pageotech.com',
   // English
-  en: 'Alistair Vance - alistair.vance@pageotech.com',
+  en: 'Alistair Vance - tair.vance@pageotech.com',
   'en-in': 'Devika Iyer - devika.iyer@pageotech.com',
   'en-us': 'Harper Davis - harper.davis@pageotech.com',
   'en-gb': 'Callum Jones - callum.jones@pageotech.com',
