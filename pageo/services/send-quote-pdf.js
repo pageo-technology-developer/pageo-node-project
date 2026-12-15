@@ -963,17 +963,17 @@ if (isThankYouOnly) {
   // First outreach only: create the draft, then send it immediately.
   // Replies (threadId set) stay drafts until their own send path.
   let sendResult = null;
-  // if (initialOutreach && !threadId) {
-  //   if (!threadRecord?.threadId || !draft?.id) {
-  //     throw new Error(
-  //       "First email draft was created but could not be sent because the thread was not saved"
-  //     );
-  //   }
-  //   const { sendThreadDraft } = require("./emailSendService");
-  //   sendResult = await sendThreadDraft(threadRecord.threadId, {
-  //     expectedGraphMessageId: draft.id
-  //   });
-  // }
+  if (initialOutreach && !threadId) {
+    if (!threadRecord?.threadId || !draft?.id) {
+      throw new Error(
+        "First email draft was created but could not be sent because the thread was not saved"
+      );
+    }
+    const { sendThreadDraft } = require("./emailSendService");
+    sendResult = await sendThreadDraft(threadRecord.threadId, {
+      expectedGraphMessageId: draft.id
+    });
+  }
 
   return {
     success: true,
