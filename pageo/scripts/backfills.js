@@ -1,6 +1,7 @@
 const path = require("path");
 const fs = require("fs");
-require("dotenv").config({ path: path.resolve(__dirname, "../../.env") });
+require("dotenv").config({  path: "/home/u4-xdegmmso7snz/www/mariog133.sg-host.com/pageo.env"});
+
 const axios = require("axios");
 const minimist = require("minimist");
 const { processLeadPipeline } = require("../claude/enrichment");
