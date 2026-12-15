@@ -229,9 +229,9 @@ async function getCompleteContacts(limit = 10, { skipFirstMailSent = true } = {}
         }, 
          {
           propertyName: "first_email_sent",
-          operator: "NOT_HAS_PROPERTY"
-          //   operator: "EQ",
-          // value: "no"
+          //operator: "NOT_HAS_PROPERTY"
+             operator: "EQ",
+           value: "no"
         }
       ]
 //'satheesh@sankar.com','dineshk@gail.co.in','sb@uceindia.com','srivatsa@rapido.bike'
