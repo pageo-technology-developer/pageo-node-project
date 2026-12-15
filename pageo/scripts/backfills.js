@@ -215,22 +215,24 @@ async function getCompleteContacts(limit = 10, { skipFirstMailSent = true } = {}
 
   const filterGroups = [
     {
-      // filters: [
-      //   {
-      //     propertyName: "backfill_status",
-      //     operator: "EQ",
-      //     value: "complete"
-      //   },
-      //   {
-      //     propertyName: "enrichment_score",
-      //     operator: "GTE",
-      //     value: "60"
-      //   }, 
-      //    {
-      //     propertyName: "first_email_sent",
-      //      operator: "NOT_HAS_PROPERTY"
-      //   }
-      // ]
+      filters: [
+        {
+          propertyName: "backfill_status",
+          operator: "EQ",
+          value: "complete"
+        },
+        {
+          propertyName: "enrichment_score",
+          operator: "GTE",
+          value: "60"
+        }, 
+         {
+          propertyName: "first_email_sent",
+          // operator: "NOT_HAS_PROPERTY"
+            operator: "EQ",
+          value: "no"
+        }
+      ]
 //'satheesh@sankar.com','dineshk@gail.co.in','sb@uceindia.com','srivatsa@rapido.bike'
 // wagner.kramer@ngi.com.br mrocha@mpsc.mp.br daniela.soares@stella.com.br 
       // filters: [
