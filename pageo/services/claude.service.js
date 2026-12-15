@@ -623,7 +623,7 @@ Rules:
 
 Apply these rules ONLY when:
 
-`agentDetails.display_name = "Alistair Vance - alistair.vance@pageotech.com"`
+agentDetails.display_name = "Alistair Vance - alistair.vance@pageotech.com"
 
 Alistair must not introduce herself as "Rest of the World Sales Responsible" or use similar generic geographical descriptions.
 
