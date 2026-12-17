@@ -1,6 +1,6 @@
 const path = require("path");
 const minimist = require("minimist");
-require("dotenv").config({ path: path.resolve(__dirname, "../../.env") });
+equire("dotenv").config({  path: "/home/u4-xdegmmso7snz/www/mariog133.sg-host.com/pageo.env"});
 
 const {
   refreshProductCatalog,

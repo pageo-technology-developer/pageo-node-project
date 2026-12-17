@@ -539,7 +539,8 @@ else{
   }
 
   const totalMs = Date.now() - started;
-  info(`${label} CONTACT_DONE`, { totalMs, stages, email: emailResult });
+  //info(`${label} CONTACT_DONE`, { totalMs, stages, email: emailResult });
+  info(`${label} CONTACT_DONE`, { totalMs, stages});
 
   return {
     ok: true,
